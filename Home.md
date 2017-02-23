@@ -11,5 +11,7 @@ Dále musím vytvořit text bakalářské práce k této aplikaci ve LaTeXu.
 Dokončení všeho a odevzdání mám plánováno do **15.4.2017.**
 
 
+
+
 ![](http://bezva.tode.cz/wp-content/uploads/2017/02/titulní-obrazovka-Zahrada.png)
 
