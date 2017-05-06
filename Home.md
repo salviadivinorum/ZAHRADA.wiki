@@ -8,5 +8,5 @@ Práce na projektu započaly dne 1.4.2016.
 **Projekt je dokončen** odevzdáním bakalářské práce dne **1.5.2017**
 
 
-![](http://bezva.tode.cz/wp-content/uploads/2017/02/titulní-obrazovka-Zahrada.png)
+![](https://github.com/salviadivinorum/ZAHRADA/blob/master/Dokumentace%20k%C3%B3du/zahradaHlavniOkno.PNG)
 
