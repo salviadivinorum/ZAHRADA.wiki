@@ -1,8 +1,7 @@
 Vítejte na ZAHRADA wiki!
-
-Zde uvádím základní informace o mém projektu **Navrhování zahrad**,
-jehož výsledkem bude stejnojmenná desktopová aplikace pro OS Windows.
-Projekt píšu v jazyce Visual C#/.NET v prostředí Visual Studio 2015.
+Jedná se o desktopovou aplikaci pro navrhování vzhelu zahrad.
+Aplilace je určena pro OS Windows 7 a vyšší.
+Zdrojový kód v jazyce Visual C#/.NET v prostředí Visual Studio 2017.
 Práce na projektu započaly dne 1.4.2016.
 
 **Projekt je dokončen** odevzdáním bakalářské práce dne **1.5.2017**
