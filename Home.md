@@ -1,4 +1,5 @@
 Vítejte na ZAHRADA wiki!
+
 Jedná se o desktopovou aplikaci pro navrhování vzhelu zahrad.
 Aplilace je určena pro OS Windows 7 a vyšší.
 Zdrojový kód v jazyce Visual C#/.NET v prostředí Visual Studio 2017.
